@@ -178,6 +178,7 @@ TARGET_USES_VULKAN := true
 
 # Init
 PRODUCT_PACKAGES += \
+    charger_fstab.qcom \
     fstab.qcom \
     fstab.qcom.first_stage_ramdisk \
     init.class_main.sh \
