@@ -176,6 +176,16 @@ PRODUCT_COPY_FILES += \
 # HWUI
 TARGET_USES_VULKAN := true
 
+# Init
+PRODUCT_PACKAGES += \
+    init.class_main.sh \
+    init.qcom.early_boot.sh \
+    init.qcom.post_boot.sh \
+    init.qcom.rc \
+    init.qcom.recovery.rc \
+    init.qcom.sh \
+    ueventd.qcom.rc
+
 # Lineage Health
 PRODUCT_PACKAGES += \
     vendor.lineage.health-service.default
