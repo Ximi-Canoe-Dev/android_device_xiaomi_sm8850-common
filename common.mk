@@ -179,12 +179,22 @@ TARGET_USES_VULKAN := true
 # Init
 PRODUCT_PACKAGES += \
     init.class_main.sh \
+    init.kernel.post_boot-memory.sh \
+    init.kernel.post_boot.sh \
     init.qcom.early_boot.sh \
     init.qcom.post_boot.sh \
     init.qcom.rc \
     init.qcom.recovery.rc \
     init.qcom.sh \
     ueventd.qcom.rc
+
+# Init (Kernel parameters)
+PRODUCT_PACKAGES += \
+$(foreach DEVICE_SKU, $(QCV_FAMILY_SKUS), \
+    init.kernel.post_boot-$(DEVICE_SKU)_5_1.sh \
+    init.kernel.post_boot-$(DEVICE_SKU)_5_2.sh \
+    init.kernel.post_boot-$(DEVICE_SKU)_6_1.sh \
+    init.kernel.post_boot-$(DEVICE_SKU)_default_6_2.sh)
 
 # Lineage Health
 PRODUCT_PACKAGES += \
