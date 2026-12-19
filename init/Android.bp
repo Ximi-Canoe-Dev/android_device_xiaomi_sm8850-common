@@ -18,6 +18,20 @@ prebuilt_etc {
 }
 
 prebuilt_etc {
+    name: "fstab.qcom",
+    src: "fstab.qcom",
+    vendor: true,
+}
+
+prebuilt_first_stage_ramdisk {
+    name: "fstab.qcom.first_stage_ramdisk",
+    src: "fstab.qcom",
+    filename: "fstab.qcom",
+    vendor_ramdisk: true,
+    install_in_root: true,
+}
+
+prebuilt_etc {
     name: "init.qcom.recovery.rc",
     src: "init.qcom.recovery.rc",
     sub_dir: "init",

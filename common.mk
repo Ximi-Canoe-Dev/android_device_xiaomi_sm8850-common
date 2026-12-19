@@ -178,6 +178,8 @@ TARGET_USES_VULKAN := true
 
 # Init
 PRODUCT_PACKAGES += \
+    fstab.qcom \
+    fstab.qcom.first_stage_ramdisk \
     init.class_main.sh \
     init.kernel.post_boot-memory.sh \
     init.kernel.post_boot.sh \
